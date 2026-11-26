@@ -23,7 +23,7 @@ Other repositories I have built: [Periscope](https://github.com/drumilbhati/peri
 
 - **Teaching Assistant, Ahmedabad University** - Supported courses in Design and Analysis of Algorithms and Data Structures, mentoring students through lab sessions and office hours.
 - **Competitive Programming Head & AU Dev Team** - Led the university programming club and worked on campus software projects.
-- **B.S. / B.Tech. in Computer Science & Engineering, Ahmedabad University** - Final-year undergraduate focused on algorithms, systems, and software engineering.
+- **B.Tech. in Computer Science & Engineering, Ahmedabad University** - Final-year undergraduate focused on algorithms, systems, and software engineering.
 
 ---
 
@@ -33,3 +33,18 @@ Other repositories I have built: [Periscope](https://github.com/drumilbhati/peri
 - **Backend, web & tools:** Node.js, Express, React, Spring Boot, gRPC, PostgreSQL, MongoDB, Redis, Docker, Git, and Linux.
 - **Hardware & low-level work:** Digital logic and state machines in Verilog, an Arduino Bluetooth car in C++, packet analysis in Python, and digital image processing coursework.
 - **Problem solving & beyond:** Solved 2,700+ coding problems across [LeetCode](https://leetcode.com/u/drumilbhati/), [Codeforces](https://codeforces.com/profile/Drumil), and CodeChef. Off screen, I play badminton and futsal.
+
+---
+
+### Stats
+
+<p>
+  <a href="https://leetcode.com/u/drumilbhati/">
+    <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&label=LeetCode&query=data.matchedUser.submitStats.acSubmissionNum[0].count&url=https://leetcode-api-faisalshohag.vercel.app/drumilbhati&color=c1c6a9&labelColor=252624&logo=leetcode&logoColor=e8e8e5" alt="LeetCode Problems Solved" />
+  </a>
+  <a href="https://codeforces.com/profile/Drumil">
+    <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&label=Codeforces&query=result[0].newRating&url=https://codeforces.com/api/user.rating?handle=Drumil&color=c1c6a9&labelColor=252624&logo=codeforces&logoColor=e8e8e5" alt="Codeforces Rating" />
+  </a>
+</p>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=drumilbhati&show_icons=true&bg_color=252624&title_color=e8e8e5&text_color=a3a49e&icon_color=c1c6a9&border_color=3a3b38)
